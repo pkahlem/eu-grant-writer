@@ -2,7 +2,7 @@
 
 **EU Grant Writer** is a free tool by **Scientific Network Management S.L. (SNM)**, Barcelona. It condenses the working method of *The EU Grant Writer's AI Playbook* by Dr Pascal Kahlem — 18 recipes in six phases for EU research and innovation proposals, informed by the patterns in 70+ real EU evaluation reports. The method is tool-neutral and works with any assistant, or with none.
 
-Dr Pascal Kahlem has worked on both sides of the EU research proposal, writing and coordinating consortium bids and serving as an evaluator. The evidence behind the method comes entirely from the applicant's side: evaluation reports received on proposals he worked on, and reports that have been publicly released. Nothing seen in confidence as an evaluator is used.
+Dr Pascal Kahlem writes and coordinates EU research consortium bids, and is on the European Commission's register of independent experts. The evidence behind the method comes entirely from the applicant's side: evaluation reports received on proposals he worked on, and reports that have been publicly released. Nothing seen in confidence is used.
 
 ## What SNM offers beyond this skill
 
