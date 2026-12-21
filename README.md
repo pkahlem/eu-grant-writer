@@ -41,29 +41,9 @@ The patterns come from 70+ real EU evaluation reports, reduced to their individu
 
 The plugin is a set of instructions and reference texts. It runs no code, makes no network requests and stores nothing; `assistants/` holds the maintainer's template for the other assistants' packs, which the plugin never reads. Whatever a user pastes into a conversation — which can include personal data, such as names in a CV or notes about partners — is processed by the assistant the user is working in, under that assistant's own terms. The skill's confidentiality guidance asks users to keep confidential and personal material out of public assistants and offers a sanitized way to work.
 
-## Install
+## Where to get it
 
-The skill follows the open [Agent Skills](https://agentskills.io) standard (`SKILL.md`). Ready-made packages for every platform are on [whetmark.com/skill](https://whetmark.com/skill) and on this repository's Releases page.
-
-- **Claude (web and desktop; Free and paid plans):** keep `eu-grant-writer.zip` zipped. In Customize > Skills choose + (or Add) > Create skill > Upload a skill, select the file and switch the skill on. Skills need *Code execution and file creation* (Settings > Capabilities); on Team and Enterprise an Owner may need to allow user-created skills.
-- **Claude apps and Cowork, as a plugin (paid plans):** in Customize > Plugins, choose Add, then Add marketplace, enter `pkahlem/eu-grant-writer`, and add the `eu-grant-writer` plugin. It updates from this repository.
-- **Claude Code:**
-
-  ```
-  /plugin marketplace add pkahlem/eu-grant-writer
-  /plugin install eu-grant-writer@snm-grant-writing
-  ```
-
-  Later corrections arrive with `/plugin marketplace update snm-grant-writing`, or automatically once auto-update is switched on for this marketplace.
-- **Codex, Gemini CLI, Cursor, GitHub Copilot and other coding agents** (Claude Code too, though the plugin above also brings updates):
-
-  ```
-  npx skills add pkahlem/eu-grant-writer
-  ```
-- **ChatGPT, any plan including Free:** unzip `eu-grant-writer-chatgpt.zip`, choose New project, then ••• > Project settings, paste `instructions.txt` as the project instructions and add the five knowledge files (the Free plan allows exactly five). Business, Enterprise and Edu workspaces can instead upload `eu-grant-writer.zip` under Plugins > Skills > Create > Upload from your computer.
-- **Gemini, personal Google accounts (free; web or Mac app):** unzip `eu-grant-writer.zip`, open Customize > Skills, choose Upload (inside the Create menu if there is no separate button) and select the `eu-grant-writer` folder.
-- **Gemini, Google Workspace accounts:** build a Gem from `eu-grant-writer-gemini.zip`; Gems keep working on Workspace accounts until 2027.
-- **Microsoft 365 Copilot (work and school accounts):** build an agent from `eu-grant-writer-copilot.zip` (New agent > Skip to configure). Uploading the knowledge files needs a Microsoft 365 Copilot licence; with the free Copilot Chat the agent works from the instructions alone.
+The skill follows the open [Agent Skills](https://agentskills.io) standard (`SKILL.md`). Ready-made packages for Claude, ChatGPT, Gemini, Microsoft 365 Copilot and coding agents, with the steps for each platform, are on [whetmark.com/skill](https://whetmark.com/skill). The same packages are attached to this repository's Releases page.
 
 The Gem, ChatGPT Project and Copilot packs are generated from this repository and attached to each release: condensed instructions from `assistants/instructions.template.md`, with the reference files as knowledge.
 
